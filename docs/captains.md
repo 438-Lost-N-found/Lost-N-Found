@@ -5,9 +5,9 @@
 | Sprint | Merge Captain | Deputy |
 |---|---|---|
 | Sprint 1 | Noemhi Marquez | Jorman Guadarrama |
-| Sprint 2 | Jorman Guadarrama | Justin Tzeng |
+| Sprint 2 | Oscar Aviles-Saldana| Noemhi Marquez |
 | Sprint 3 | Justin Tzeng | Oscar Aviles-Saldana |
-| Sprint 4 | Oscar Aviles-Saldana | Noemhi Marquez |
+| Sprint 4 | Jorman Guadarrama| Justin Tzeng|
 ## Merge Captain Responsibilities
 
 - Coordinate pull request reviews.
